@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html>
+<head>
+
+<meta charset="UTF-8">
+
+<script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+
+<style>
+
+body{
+    font-family:Arial;
+    background:#f4f4f4;
+    padding:40px;
+}
+
+h1{
+    text-align:center;
+    color:#e5243b;
+}
+
+.pregunta{
+    background:#e5243b;
+    color:white;
+    padding:15px;
+    margin-top:10px;
+    cursor:pointer;
+    border-radius:10px;
+}
+
+.respuesta{
+    display:none;
+    background:white;
+    padding:15px;
+    border-radius:10px;
+}
+
+</style>
+
+</head>
+
+<body>
+
+<h1>ODS 1: Preguntas frecuentes</h1>
+
+<div class="pregunta">
+¿Qué busca el ODS 1?
+</div>
+
+<div class="respuesta">
+Busca poner fin a la pobreza en todas sus formas.
+</div>
+
+
+<div class="pregunta">
+¿Por qué existe la pobreza?
+</div>
+
+<div class="respuesta">
+Por desigualdad social, falta de oportunidades y acceso limitado a recursos.
+</div>
+
+
+<div class="pregunta">
+¿Cómo podemos ayudar?
+</div>
+
+<div class="respuesta">
+Promoviendo educación, empleo digno e inclusión social.
+</div>
+
+
+<script>
+
+$(".pregunta").click(function(){
+    $(this).next().slideToggle();
+});
+
+</script>
+
+</body>
+</html>

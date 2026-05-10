@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html>
+<head>
+
+<meta charset="UTF-8">
+
+<link rel="stylesheet"
+href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css"/>
+
+<style>
+
+body{
+    font-family:Arial;
+    text-align:center;
+    padding:40px;
+    background:#f4f4f4;
+}
+
+h1{
+    color:#e5243b;
+}
+
+.swiper{
+    width:700px;
+    height:300px;
+}
+
+.swiper-slide{
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    font-size:28px;
+    border-radius:20px;
+}
+
+</style>
+
+</head>
+
+<body>
+
+<h1>Acciones para combatir la pobreza</h1>
+
+<div class="swiper">
+
+    <div class="swiper-wrapper">
+
+        <div class="swiper-slide">
+            Educación para todos 📚
+        </div>
+
+        <div class="swiper-slide">
+            Empleo digno 💼
+        </div>
+
+        <div class="swiper-slide">
+            Alimentación y salud ❤️
+        </div>
+
+    </div>
+
+</div>
+
+
+<script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+
+<script>
+
+new Swiper(".swiper",{
+    loop:true,
+
+    autoplay:{
+        delay:2000
+    }
+});
+
+</script>
+
+</body>
+</html>

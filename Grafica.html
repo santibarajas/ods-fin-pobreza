@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ODS 1 - Fin de la pobreza</title>
+
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+
+    <style>
+        body{
+            font-family:Arial;
+            text-align:center;
+            background:#f4f4f4;
+            padding:40px;
+        }
+
+        .contenedor{
+            width:700px;
+            margin:auto;
+        }
+
+        h1{
+            color:#e5243b;
+        }
+    </style>
+</head>
+<body>
+
+    <h1>ODS 1: Fin de la pobreza</h1>
+    <h3>Problemáticas sociales prioritarias</h3>
+
+    <div class="contenedor">
+        <canvas id="miGrafica"></canvas>
+    </div>
+
+    <script>
+
+        const ctx = document.getElementById("miGrafica");
+
+        new Chart(ctx,{
+            type:"bar",
+
+            data:{
+                labels:[
+                    "Pobreza extrema",
+                    "Educación",
+                    "Alimentación",
+                    "Vivienda",
+                    "Empleo"
+                ],
+
+                datasets:[{
+                    label:"Nivel de atención (%)",
+                    data:[85,70,75,65,80]
+                }]
+            }
+        });
+
+    </script>
+
+</body>
+</html>
